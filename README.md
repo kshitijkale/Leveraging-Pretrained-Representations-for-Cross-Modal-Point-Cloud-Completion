@@ -18,6 +18,8 @@ We challenge this paradigm by demonstrating that knowledge from large-scale, pre
 2.  **Semantic Priors:** Extracted from a pre-trained Vision Transformer (DINOv2).
 
 By replacing the original image encoder in the EGIInet framework with our module, we achieve a **7% performance increase** on unseen categories without altering the rest of the architecture, producing more semantically coherent and structurally accurate 3D shapes.
+<img width="1028" height="259" alt="image" src="https://github.com/user-attachments/assets/a018806f-dd46-4672-aec5-844388860577" />
+<img width="873" height="516" alt="image" src="https://github.com/user-attachments/assets/c207c0f3-29bc-47ec-b3cc-5081f5ee74f8" />
 
 -----
 
